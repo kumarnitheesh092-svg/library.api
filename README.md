@@ -45,3 +45,4 @@ Open /docs to try every endpoint in the browser.
 | prod | Final live version |
 
 Work is done in feature/<name> branches and merged through pull requests.
+Tested on Ubuntu Linux
